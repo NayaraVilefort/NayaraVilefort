@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I´m Nayara Vilefort 👋
 
-<!--
-**NayaraVilefort/NayaraVilefort** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Gerontologist developing my skills in Digital Health, Artificial Intelligence and Health Data Science.
 
-Here are some ideas to get you started:
+My work and learning interests are centred on ageing, health data, ethical use of technology, cybersecurity, accessible communication and social impact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+
+- Gerontology and healthy ageing
+- Digital Health
+- Artificial Intelligence applied to health
+- Health Data Science
+- Cybersecurity and protection of sensitive data
+- Accessible communication and health education
+- Children's literature as a tool for care, education and inclusion
+
+## Current Learning Journey
+
+I am currently studying AI and Health Data Science and participating in the Mulher Digital programme in Cybersecurity.
+
+## Portfolio Focus
+
+This GitHub profile will document my learning journey, practical projects, notes and small experiments connecting health, technology and communication.
+
